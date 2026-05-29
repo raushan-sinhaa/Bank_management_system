@@ -1,0 +1,18 @@
+[
+    {
+        "name": "sinha",
+        "age": 23,
+        "email": "sinha@outlook.com",
+        "pin": "1234",
+        "account_no": "UKCKT4G0",
+        "balance": 0
+    },
+    {
+        "name": "Ayush Yadav",
+        "age": 34,
+        "email": "ayush@outlook.com",
+        "pin": "2345",
+        "account_no": "88UKHUJY",
+        "balance": 5000
+    }
+]
